@@ -260,11 +260,16 @@ struct ImageWorkspaceView: View {
                         }
                     }
                 }
-                Text((model.selected?.lastPathComponent ?? "") + "    " + sourcePixels + "  →  " + model.resultDimensions)
+                Text(previewCaption)
                     .monospacedDigit().lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary).font(.callout)
             }
         }
     }
+    private var previewCaption: String {
+        let filename = model.selected?.lastPathComponent ?? ""
+        return "\(filename)    \(sourcePixels)  →  \(model.resultDimensions)"
+    }
+
     private var outputDescription: String {
         guard let bytes = model.previewBytes else { return model.resultDimensions }
         let size = ByteCountFormatter.string(fromByteCount: Int64(bytes), countStyle: .file)
