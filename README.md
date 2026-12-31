@@ -8,11 +8,11 @@
 
 免费使用，坚持开源。文件在 Mac 本地处理，无需注册。
 
-[**下载 Mac 预览版**](https://github.com/oiiizhou/QingYou/releases/tag/preview-0.2.2)　·　[**在线体验右键菜单**](https://oiiizhou.github.io/QingYou/)　·　[反馈问题](https://github.com/oiiizhou/QingYou/issues)
+[**下载 0.4.0 开发版**](https://github.com/oiiizhou/QingYou/releases/tag/preview-0.4.0)　·　[**在线体验右键菜单**](https://oiiizhou.github.io/QingYou/)　·　[反馈问题](https://github.com/oiiizhou/QingYou/issues)
 
 <a href="https://oiiizhou.github.io/QingYou/"><img src="docs/assets/workbench.png" width="760" alt="轻右工作台，支持拖入文件、调整图片、识别文字和整理 PDF"></a>
 
-<sub>工作台与在线演示展示 0.4.0 开发版。当前下载版本为 0.2.2，部分功能尚未发布。</sub>
+<sub>轻右 0.4.0 开发版 · Apple Silicon 与 Intel 通用安装包</sub>
 
 </div>
 
@@ -26,7 +26,7 @@
 
 下载 DMG，将轻右拖入「应用程序」。打开轻右，按提示启用访达扩展，回到文件夹空白处右键，试试「新建文件」。
 
-需要 macOS 13 或更新版本，PDF 压缩需要 macOS 13.4+。预览版尚未经过 Apple 公证。
+需要 macOS 13 或更新版本，PDF 压缩需要 macOS 13.4+。开发版尚未经过 Apple 公证。
 
 <details>
 <summary>从源码运行开发版</summary>

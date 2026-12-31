@@ -2,7 +2,7 @@
 文档更新：2026-12-31
 
 当前状态
-本包是 0.4.0 开发预览，供另一台 Mac 安装测试；不是已公证的正式发行版。
+GitHub 发布的 0.4.0 开发版包含 Apple Silicon 和 Intel 两种架构，尚未经过 Apple 公证。
 本地构建默认适配当前 Mac 的处理器。跨机安装前请核对安装包支持的架构。
 最低目标为 macOS 13；PDF 压缩需要 13.4 或更新系统。
 Intel 与更早 macOS 尚待实际设备验证。
@@ -47,7 +47,7 @@ Intel 与更早 macOS 尚待实际设备验证。
 Apple 官方说明：https://support.apple.com/zh-cn/102445
 不要关闭系统安全检查；若提示文件已损坏或无法加载扩展，记录提示并反馈。
 已在 Apple Silicon / macOS 27.2.1 本地验证，Intel 与更早系统仍待实机覆盖。
-完整功能、验证范围与限制见源码仓库 README.md 和 docs/VERIFICATION.md。
+反馈问题请访问 https://github.com/oiiizhou/QingYou/issues
 
 卸载
 退出轻右，将应用移到废纸篓，或在工程中运行 scripts/uninstall.sh。
